@@ -1,14 +1,11 @@
-package com.shcherbakov.tip_time_theme
-
-import org.jetbrains.annotations.TestOnly
+import com.shcherbakov.tip_time_theme.calculateTip
 import org.junit.Assert.assertEquals
+import org.junit.Test
 import java.text.NumberFormat
-import org.json.Test
-
 
 
 class TipCalculatorTests {
-    @TestOnly
+    @Test
     fun calculateTip_20PercentNoRoundUp() {
         val amount = 10.00
         val tipPercent = 20.00
